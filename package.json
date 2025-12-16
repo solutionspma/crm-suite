@@ -10,9 +10,9 @@
     "test": "echo \"No tests yet\" && exit 0"
   },
   "dependencies": {
+    "@sendgrid/mail": "^8.1.6",
     "@supabase/supabase-js": "^2.39.0",
     "nanoid": "^5.0.4",
-    "nodemailer": "^6.9.7",
     "openai": "^4.24.0",
     "stripe": "^14.10.0"
   },
